@@ -35,7 +35,7 @@ dialog{padding:0;border:1px solid var(--line);border-radius:5px;background:var(-
 .section-nav{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 17px}
 #mobile-cabinet-list{display:none}
 @media screen and (max-width:840px){
- #mobile-cabinet-list{display:block;position:fixed;z-index:5;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:8em;min-height:46px;padding:8px 12px;color:#fff;background:var(--teal);border:2px solid #fff;border-radius:24px;box-shadow:0 2px 10px #17211e42;font:700 16px/1.4 var(--sans);cursor:pointer}
+ #mobile-cabinet-list{display:block;position:fixed;z-index:5;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));width:9.5em;min-height:46px;padding:8px 12px;color:#fff;background:var(--teal);border:2px solid #fff;border-radius:24px;box-shadow:0 2px 10px #17211e42;font:700 16px/1.4 var(--sans);cursor:pointer}
  #mobile-cabinet-list option{color:var(--ink);background:var(--paper)}
  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
  #viewer #mobile-cabinet-list{position:static;align-self:flex-end;flex:none;margin:5px 10px}
@@ -132,7 +132,7 @@ dialog{padding:0;border:1px solid var(--line);border-radius:5px;background:var(-
     <p class="refs"><b>資料依據</b>　施工圖第 15 頁 E06、E06-1，第 16 頁 E07、E08　／　3D 提案第 11–13 頁　／　工程施工報價單第 5 頁（專用迴路）、第 6–7 頁（木作、塗裝）、第 10 頁（檯面與圓弧加工）</p></section>
 <footer><span>葳屋 · 櫃體估價規格與圖說</span><a href="#top">回到頁首 ↑</a></footer></div></div></main>
 <dialog id="viewer" aria-labelledby="view-title"><div class="toolbar"><strong id="view-title">圖面</strong><div><button type="button" id="zoom" aria-pressed="false">原尺寸</button><button type="button" id="close">關閉</button></div></div><div id="canvas" tabindex="0" aria-label="圖面檢視區，可捲動查看原尺寸"><img id="large" alt=""></div></dialog>
-<select id="mobile-cabinet-list" aria-label="櫃子清單"><option value="" selected disabled>櫃子清單</option><option value="summary">規格總覽</option><option value="low">電視矮櫃</option><option value="shoe">鞋櫃與穿鞋椅</option><option value="wardrobe">主臥衣櫃</option><option value="master">主浴洗手台及下櫃</option><option value="guest">客浴洗手台下櫃</option><option value="upper">電視上方收納櫃、窄門與寬門</option><option value="island">中島電器櫃含檯面</option></select>
+<select id="mobile-cabinet-list" aria-label="點擊開啟清單"><option value="" selected disabled>點擊開啟清單</option><option value="summary">規格總覽</option><option value="low">電視矮櫃</option><option value="shoe">鞋櫃與穿鞋椅</option><option value="wardrobe">主臥衣櫃</option><option value="master">主浴洗手台及下櫃</option><option value="guest">客浴洗手台下櫃</option><option value="upper">電視上方收納櫃、窄門與寬門</option><option value="island">中島電器櫃含檯面</option></select>
 <script>const viewer=document.getElementById('viewer');
 const canvas=document.getElementById('canvas');
 const photo=document.getElementById('large');
